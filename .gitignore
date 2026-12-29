@@ -1,0 +1,17 @@
+# Runtime data & databases (contain tokens, certs, and local state)
+monitor-stack/beszel_data/
+monitor-stack/uptime_kuma_data/
+monitor-stack/caddy_data/
+monitor-stack/caddy_config/
+monitor-stack/homepage_config/logs/
+
+# Secrets & environment files
+.env
+*.env
+*.key
+*.pem
+*.crt
+
+# OS / Editor files
+.DS_Store
+Thumbs.db

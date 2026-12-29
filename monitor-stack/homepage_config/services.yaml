@@ -1,0 +1,19 @@
+- Infrastructure:
+    - Proxmox PVE-1:
+        icon: proxmox.png
+        href: https://pve1.home.arpa
+        description: Pi 5 Node 1 (Monitor)
+    - Proxmox PVE-2:
+        icon: proxmox.png
+        href: https://pve2.home.arpa
+        description: Pi 5 Node 2 (Local AI)
+
+- Monitoring:
+    - Beszel:
+        icon: beszel.png
+        href: http://beszel.home.arpa
+        description: CPU, RAM & Temperature
+    - Uptime Kuma:
+        icon: uptime-kuma.png
+        href: http://status.home.arpa
+        description: Network & Service Status

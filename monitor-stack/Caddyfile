@@ -1,0 +1,29 @@
+http://home.home.arpa {
+    reverse_proxy homepage:3000
+}
+
+http://beszel.home.arpa {
+    reverse_proxy beszel:8090
+}
+
+http://status.home.arpa {
+    reverse_proxy uptime-kuma:3001
+}
+
+https://pve1.home.arpa {
+    tls internal
+    reverse_proxy https://192.168.0.11:8006 {
+        transport http {
+            tls_insecure_skip_verify
+        }
+    }
+}
+
+https://pve2.home.arpa {
+    tls internal
+    reverse_proxy https://192.168.0.12:8006 {
+        transport http {
+            tls_insecure_skip_verify
+        }
+    }
+}
